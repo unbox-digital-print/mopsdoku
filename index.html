@@ -467,9 +467,10 @@
     transform: rotate(1.5deg);
   }
   .hero-dossier-stamp {
-    display: inline-block;
+    display: table;
+    max-width: calc(100% - 30px);
     font-family: var(--font-stamp);
-    font-size: 14px;
+    font-size: clamp(12px, 3.8vw, 14px);
     letter-spacing: 1.5px;
     color: var(--crime-red);
     border: 2.5px solid var(--crime-red);
@@ -506,10 +507,10 @@
   }
   .hero-dossier-wax {
     position: absolute;
-    top: -16px;
-    right: -14px;
-    width: 54px;
-    height: 54px;
+    top: 6px;
+    right: 6px;
+    width: clamp(36px, 12vw, 54px);
+    height: auto;
     object-fit: contain;
     filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.45));
   }
@@ -1872,7 +1873,7 @@
     <div class="section-inner">
       <div class="section-hdr">
         <span class="section-kicker" data-i18n="sus_kicker">Die Bewohner der Villa Wuff</span>
-        <h2 class="section-title" data-i18n="sus_title">16 handgezeichnete Mops-Verdächtige</h2>
+        <h2 class="section-title" data-i18n="sus_title">16 liebevoll gestaltete Mops-Verdächtige</h2>
         <p class="section-sub" data-i18n="sus_sub">Von Bruno bis Klara – jeder Mops hat seinen eigenen Charakter, ein eigenes Polaroid-Porträt und immer ein verdächtig gutes Alibi.</p>
       </div>
       <div class="suspects-grid" id="suspects-grid"></div>
@@ -1934,7 +1935,7 @@
           <div>
             <h3 data-i18n="sup_title">Projekt freiwillig unterstützen</h3>
             <p data-i18n="sup_desc">
-              MOPSDOKU ist mein unabhängiges Herzensprojekt. Wenn dir die Fälle von Inspektor Schnüffel Spaß machen, kannst du die weitere Entwicklung mit einem Kaffee oder einem Leckerli für die Möpse unterstützen.
+              Ich entwickle MOPSDOKU allein. Wenn dir die Fälle von Inspektor Schnüffel Spaß machen, kannst du die weitere Entwicklung mit einem Kaffee oder einem Leckerli für die Möpse unterstützen.
             </p>
           </div>
           <div>
@@ -1957,7 +1958,7 @@
               </a>
             </div>
             <p class="support-note" style="margin-top:10px;" data-i18n="sup_note">
-              Deine Unterstützung ist freiwillig und schaltet keine Spielfunktionen frei. „Werbung entfernen“ ist ein separater Einmalkauf in der App.
+              Deine Unterstützung ist freiwillig und schaltet keine Spielfunktionen frei.
             </p>
           </div>
         </div>
@@ -2096,7 +2097,7 @@
       room_bath: "Bad",
       room_garden: "Garten",
       sus_kicker: "Die Bewohner der Villa Wuff",
-      sus_title: "16 handgezeichnete Mops-Verdächtige",
+      sus_title: "16 liebevoll gestaltete Mops-Verdächtige",
       sus_sub: "Von Bruno bis Klara – jeder Mops hat seinen eigenen Charakter, ein eigenes Polaroid-Porträt und immer ein verdächtig gutes Alibi.",
       ranks_kicker: "100 Fälle · 5 Schwierigkeitsstufen",
       ranks_title: "Steige auf bis zu Sherlock Bones",
@@ -2110,10 +2111,10 @@
       gp_desc: "Lade dir MOPSDOKU direkt auf dein Android-Smartphone herunter. Spiele 100 liebevoll gestaltete Krimi-Sudokus – mit integriertem Level-Generator für frische Varianten, stimmungsvoller Detektivmusik und Offline-Modus.",
       gp_note: "Android · Entwickelt von Un!Box Digital & Print",
       sup_title: "Projekt freiwillig unterstützen",
-      sup_desc: "MOPSDOKU ist mein unabhängiges Herzensprojekt. Wenn dir die Fälle von Inspektor Schnüffel Spaß machen, kannst du die weitere Entwicklung mit einem Kaffee oder einem Leckerli für die Möpse unterstützen.",
+      sup_desc: "Ich entwickle MOPSDOKU allein. Wenn dir die Fälle von Inspektor Schnüffel Spaß machen, kannst du die weitere Entwicklung mit einem Kaffee oder einem Leckerli für die Möpse unterstützen.",
       bmac_btn: "Buy me a coffee",
       paypal_btn: "Mit PayPal unterstützen",
-      sup_note: "Deine Unterstützung ist freiwillig und schaltet keine Spielfunktionen frei. „Werbung entfernen“ ist ein separater Einmalkauf in der App.",
+      sup_note: "Deine Unterstützung ist freiwillig und schaltet keine Spielfunktionen frei.",
       footer_privacy: "Datenschutz / Privacy Policy",
       footer_top: "Nach oben ↑"
     },
@@ -2201,7 +2202,7 @@
       room_bath: "Bath",
       room_garden: "Garden",
       sus_kicker: "The Residents of Villa Wuff",
-      sus_title: "16 Hand-Drawn Pug Suspects",
+      sus_title: "16 Lovingly Designed Pug Suspects",
       sus_sub: "From Bruno to Klara – every pug has their own quirky charm, a Polaroid portrait, and always a suspiciously convenient alibi.",
       ranks_kicker: "100 Cases · 5 Difficulty Tiers",
       ranks_title: "Rise to Sherlock Bones",
@@ -2215,10 +2216,10 @@
       gp_desc: "Download PUGDOKU on your Android smartphone. Enjoy 100 lovingly crafted murder-mystery Sudokus – with a built-in level generator for fresh variants, atmospheric detective music, and full offline play.",
       gp_note: "Android · Crafted by Un!Box Digital & Print",
       sup_title: "Voluntary Project Support",
-      sup_desc: "PUGDOKU is my independent passion project. If you enjoy Inspector Snoop's cases, you can support development by buying me a coffee or the pugs a treat.",
+      sup_desc: "I develop PUGDOKU on my own. If you enjoy Inspector Snoop's cases, you can support development by buying me a coffee or the pugs a treat.",
       bmac_btn: "Buy me a coffee",
       paypal_btn: "Support via PayPal",
-      sup_note: "Your support is optional and does not unlock any game features. Remove Ads is a separate one-time purchase in the app.",
+      sup_note: "Your support is optional and does not unlock any game features.",
       footer_privacy: "Privacy Policy / Datenschutz",
       footer_top: "Back to Top ↑"
     }
